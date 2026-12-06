@@ -2,7 +2,13 @@
 
 [Русский](README.ru.md) | [中文](README.md)
 
-> **This is a community build** (branch `community-build`): it adds the notification card, Fn+R / F3 / Fn+P hints and a touchscreen switch on top of the official `dev`. The built exe is on the [latest release](https://github.com/rd-zzzz/Honor-PC-Helper/releases/latest) page; the official app lives in [Wintego/Honor-PC-Helper](https://github.com/Wintego/Honor-PC-Helper).
+> **This repository is no longer updated. Development has moved to [rd-zzzz/Honor-MagicBook-Helper](https://github.com/rd-zzzz/Honor-MagicBook-Helper).**
+>
+> Why: the next step is a visual control panel (sidebar navigation, one page per category), and that is far more than "a few more items in the tray menu" - it has to own state display, multi-step settings, time pickers, and a rework of how state refreshes and how commands reach the privileged task. That needs its own release cadence, issue tracker and version line, which conflicts with this branch's job of following the official `dev`.
+>
+> The new repository counts its versions from **1.0.0**. The last release here is still **1.15.0**; later commits stop at 1.16.0, which was never released and contains the command-channel fix plus the panel specification. Releases up to 1.15.0 stay here as an archive.
+>
+> This note replaces the previous description: a community build on top of the official `dev`, adding the notification card, Fn+R / F3 / Fn+P hints and a touchscreen switch; the official app lives in [Wintego/Honor-PC-Helper](https://github.com/Wintego/Honor-PC-Helper).
 
 [![Latest release](https://img.shields.io/github/v/release/rd-zzzz/Honor-PC-Helper?label=download)](https://github.com/rd-zzzz/Honor-PC-Helper/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/rd-zzzz/Honor-PC-Helper/total)](https://github.com/rd-zzzz/Honor-PC-Helper/releases)

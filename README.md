@@ -2,7 +2,13 @@
 
 [English](README.en.md) | [Русский](README.ru.md)
 
-> **这是社区构建分支**（`community-build`）：在官方 `dev` 基础上加入通知卡片、Fn+R / F3 / Fn+P 提示和触摸屏开关。构建好的版本见本仓库[最新发布](https://github.com/rd-zzzz/Honor-PC-Helper/releases/latest)；官方版本在 [Wintego/Honor-PC-Helper](https://github.com/Wintego/Honor-PC-Helper)。
+> **本仓库已停止更新，开发已迁移至 [rd-zzzz/Honor-MagicBook-Helper](https://github.com/rd-zzzz/Honor-MagicBook-Helper)。**
+>
+> 迁移原因：下一步要加入可视化控制面板（左侧分类导航 + 右侧内容区），改动范围远超"托盘菜单里加几项"——它要接管状态展示、多步设置和时间选择，还要重做状态刷新与命令通道。这需要独立的发布节奏、issue 跟踪和版本线，继续放在这个社区构建分支上会与"紧跟官方 `dev`"的定位冲突。
+>
+> 新仓库的版本号从 **1.0.0** 重新计数；本仓库最后一次发布仍是 **1.15.0**，此后的提交停在 1.16.0（未发版，含命令通道修复与面板设计稿）。1.15.0 及更早的发行版会继续留在这里，作为历史版本存档。
+>
+> 原来这段说明：本仓库是官方 `dev` 基础上的社区构建，加入通知卡片、Fn+R / F3 / Fn+P 提示和触摸屏开关；官方版本在 [Wintego/Honor-PC-Helper](https://github.com/Wintego/Honor-PC-Helper)。
 
 [![最新版本](https://img.shields.io/github/v/release/rd-zzzz/Honor-PC-Helper?label=%E4%B8%8B%E8%BD%BD)](https://github.com/rd-zzzz/Honor-PC-Helper/releases/latest)
 [![下载量](https://img.shields.io/github/downloads/rd-zzzz/Honor-PC-Helper/total)](https://github.com/rd-zzzz/Honor-PC-Helper/releases)
